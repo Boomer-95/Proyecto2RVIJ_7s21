@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Proyecto2RVIJ_7s21</string>
+    <string name="titulo">Programa Colores</string>
+    <string name="col">Lista de Colores:</string>
+    <string name="btn1">Aplicar Color</string>
+    <string name="btn2">Agregar Color</string>
+    <string name="co">Color:</string>
+    <string name="nom">Ingresa el Nombre del Color</string>
+    <string name="hex">Valor Hexadecimal:</string>
+    <string name="rgb">Ingresa el Valor Hexadecimal con #</string>
+    <string name="btn3">Cancelar</string>
+    <string name="btn4">Agregar</string>
+
+</resources>
